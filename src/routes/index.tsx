@@ -211,11 +211,12 @@ function Index() {
 
       {/* CTA */}
       <section className="mx-auto max-w-7xl px-5 lg:px-8 pb-24">
-        <div className="relative overflow-hidden rounded-3xl bg-gradient-hero p-10 lg:p-16 text-primary-foreground shadow-elegant">
-          <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-accent/30 blur-3xl" />
+        <div className="relative overflow-hidden rounded-3xl bg-gradient-hero border border-border p-10 lg:p-16 text-foreground shadow-elegant">
+          <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-primary/15 blur-3xl" />
+          <div className="absolute -left-16 -bottom-16 h-64 w-64 rounded-full bg-brand-green/15 blur-3xl" />
           <div className="relative max-w-2xl">
             <h2 className="text-4xl sm:text-5xl font-bold text-balance">Redo att ta första steget?</h2>
-            <p className="mt-4 text-primary-foreground/80 text-lg">
+            <p className="mt-4 text-muted-foreground text-lg">
               Du är värd att unna dig friheten att köra vart du vill. Vi är här för att hjälpa dig hela vägen.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
@@ -223,13 +224,13 @@ function Index() {
                 href="https://www.trafikskolaonline.se/skola/hogdalens"
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-full bg-accent text-accent-foreground px-7 py-3.5 text-sm font-semibold hover:scale-[1.02] transition"
+                className="inline-flex items-center gap-2 rounded-full bg-primary text-primary-foreground px-7 py-3.5 text-sm font-semibold hover:scale-[1.02] transition shadow-soft"
               >
                 Boka online <ArrowRight className="h-4 w-4" />
               </a>
               <Link
                 to="/kontakt"
-                className="inline-flex items-center gap-2 rounded-full border border-primary-foreground/30 bg-primary-foreground/10 backdrop-blur px-7 py-3.5 text-sm font-semibold hover:bg-primary-foreground/20"
+                className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-7 py-3.5 text-sm font-semibold hover:bg-secondary"
               >
                 Kontakta oss
               </Link>
