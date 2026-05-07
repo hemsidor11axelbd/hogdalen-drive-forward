@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Layout } from "@/components/site/Layout";
+import omossImg from "@/assets/page-omoss.jpg";
 
 export const Route = createFileRoute("/om-oss")({
   head: () => ({
@@ -18,13 +19,15 @@ const team = ["Anna", "Victoria", "Pierre", "André", "Balder", "Magnus", "Lana"
 function Page() {
   return (
     <Layout>
-      <section className="bg-gradient-hero border-b border-border">
-        <div className="mx-auto max-w-7xl px-5 lg:px-8 py-20 lg:py-28">
-          <p className="text-sm font-semibold uppercase tracking-wider text-primary">Om oss</p>
+      <section className="relative overflow-hidden border-b border-border">
+        <img src={omossImg} alt="" aria-hidden className="absolute inset-0 -z-20 h-full w-full object-cover" />
+        <div className="absolute inset-0 -z-10 bg-[linear-gradient(110deg,oklch(0.2_0.03_45/0.85)_0%,oklch(0.25_0.05_45/0.6)_60%,oklch(0.3_0.06_45/0.25)_100%)]" />
+        <div className="mx-auto max-w-7xl px-5 lg:px-8 py-20 lg:py-28 text-white">
+          <p className="text-sm font-semibold uppercase tracking-wider text-white/90">Om oss</p>
           <h1 className="mt-3 text-5xl sm:text-6xl font-bold text-balance max-w-3xl">
             Engagerade trafiklärare med ett enda mål — din körglädje.
           </h1>
-          <p className="mt-6 text-lg text-muted-foreground max-w-2xl">
+          <p className="mt-6 text-lg text-white/85 max-w-2xl">
             Körkortsbolaget Stockholm Högdalens Trafikskola AB drivs av människor som
             brinner för trafiksäkerhet och bra pedagogik.
           </p>

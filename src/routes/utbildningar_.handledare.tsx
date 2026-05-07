@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { BookOpen } from "lucide-react";
 import { UtbildningPage } from "@/components/site/UtbildningPage";
+import heroImg from "@/assets/edu-handledare.jpg";
 
 export const Route = createFileRoute("/utbildningar_/handledare")({
   head: () => ({
@@ -17,6 +18,7 @@ export const Route = createFileRoute("/utbildningar_/handledare")({
         eyebrow: "Handledare",
         title: "Handledarutbildning (introduktionsutbildning)",
         icon: BookOpen,
+        heroImage: heroImg,
         price: "350 kr per person",
         intro:
           "För att få övningsköra privat krävs att både elev och handledare gått introduktionsutbildningen. Vi håller kurs varannan vecka.",

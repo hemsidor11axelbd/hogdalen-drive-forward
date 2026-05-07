@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Layout } from "@/components/site/Layout";
 import { Bike, Check, ArrowRight } from "lucide-react";
+import mopedImg from "@/assets/edu-moped.jpg";
 
 export const Route = createFileRoute("/moped")({
   head: () => ({
@@ -25,20 +26,22 @@ const includes = [
 function Page() {
   return (
     <Layout>
-      <section className="bg-gradient-hero border-b border-border">
-        <div className="mx-auto max-w-7xl px-5 lg:px-8 py-20 lg:py-24">
+      <section className="relative overflow-hidden border-b border-border">
+        <img src={mopedImg} alt="" aria-hidden className="absolute inset-0 -z-20 h-full w-full object-cover" />
+        <div className="absolute inset-0 -z-10 bg-[linear-gradient(110deg,oklch(0.2_0.03_45/0.85)_0%,oklch(0.25_0.05_45/0.6)_60%,oklch(0.3_0.06_45/0.25)_100%)]" />
+        <div className="mx-auto max-w-7xl px-5 lg:px-8 py-20 lg:py-24 text-white">
           <div className="flex items-start gap-5">
             <div className="h-14 w-14 rounded-2xl bg-primary text-primary-foreground flex items-center justify-center shadow-soft">
               <Bike className="h-6 w-6" />
             </div>
             <div>
-              <p className="text-sm font-semibold uppercase tracking-wider text-primary">Moped</p>
+              <p className="text-sm font-semibold uppercase tracking-wider text-white/90">Moped</p>
               <h1 className="mt-2 text-4xl sm:text-5xl font-bold text-balance max-w-3xl">
                 Mopedutbildning AM
               </h1>
             </div>
           </div>
-          <p className="mt-6 text-lg text-muted-foreground max-w-2xl">
+          <p className="mt-6 text-lg text-white/85 max-w-2xl">
             Ta mopedkörkort (klass 1) hos oss. Vi har komplett upplägg med både teori och praktik —
             och just nu kör vi kampanjpris för 2026.
           </p>

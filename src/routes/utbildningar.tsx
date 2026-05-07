@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Layout } from "@/components/site/Layout";
 import { Car, ShieldAlert, BookOpen, Bike, Zap, ArrowRight } from "lucide-react";
+import overviewImg from "@/assets/edu-overview.jpg";
 
 export const Route = createFileRoute("/utbildningar")({
   head: () => ({
@@ -58,13 +59,15 @@ const courses = [
 function Page() {
   return (
     <Layout>
-      <section className="bg-gradient-hero border-b border-border">
-        <div className="mx-auto max-w-7xl px-5 lg:px-8 py-20 lg:py-28">
-          <p className="text-sm font-semibold uppercase tracking-wider text-primary">Utbildningar</p>
+      <section className="relative overflow-hidden border-b border-border">
+        <img src={overviewImg} alt="" aria-hidden className="absolute inset-0 -z-20 h-full w-full object-cover" />
+        <div className="absolute inset-0 -z-10 bg-[linear-gradient(110deg,oklch(0.2_0.03_45/0.85)_0%,oklch(0.25_0.05_45/0.6)_60%,oklch(0.3_0.06_45/0.25)_100%)]" />
+        <div className="mx-auto max-w-7xl px-5 lg:px-8 py-20 lg:py-28 text-white">
+          <p className="text-sm font-semibold uppercase tracking-wider text-white/90">Utbildningar</p>
           <h1 className="mt-3 text-5xl sm:text-6xl font-bold text-balance max-w-3xl">
             Allt du behöver för körkortet — under ett tak.
           </h1>
-          <p className="mt-6 text-lg text-muted-foreground max-w-2xl">
+          <p className="mt-6 text-lg text-white/85 max-w-2xl">
             Från första teori-passet till uppkörningen. Vi har erfarenhet av varje moment och en
             plan som passar dig.
           </p>

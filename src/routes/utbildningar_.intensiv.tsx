@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Zap } from "lucide-react";
 import { UtbildningPage } from "@/components/site/UtbildningPage";
+import heroImg from "@/assets/edu-intensiv.jpg";
 
 export const Route = createFileRoute("/utbildningar_/intensiv")({
   head: () => ({
@@ -17,6 +18,7 @@ export const Route = createFileRoute("/utbildningar_/intensiv")({
         eyebrow: "Intensiv",
         title: "Intensivkurs — körkort på kort tid",
         icon: Zap,
+        heroImage: heroImg,
         intro:
           "Vill du ha körkortet på några veckor istället för månader? Vår intensivkurs paketerar lektioner, riskutbildningar och teori till ett komplett upplägg.",
         highlights: [

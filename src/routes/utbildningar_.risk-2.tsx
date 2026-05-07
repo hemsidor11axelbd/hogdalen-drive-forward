@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ShieldAlert } from "lucide-react";
 import { UtbildningPage } from "@/components/site/UtbildningPage";
+import heroImg from "@/assets/edu-risk2.jpg";
 
 export const Route = createFileRoute("/utbildningar_/risk-2")({
   head: () => ({
@@ -17,6 +18,7 @@ export const Route = createFileRoute("/utbildningar_/risk-2")({
         eyebrow: "Risk 2",
         title: "Riskutbildning 2 — halkbanan",
         icon: ShieldAlert,
+        heroImage: heroImg,
         intro:
           "Riskutbildning 2 är den praktiska delen där du får uppleva hur bilen beter sig på halt underlag och lär dig hantera riskfyllda situationer.",
         highlights: [
