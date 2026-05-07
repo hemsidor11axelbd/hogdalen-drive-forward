@@ -58,15 +58,15 @@ export function Header() {
       </div>
 
       {open && (
-        <div className="md:hidden border-t border-border bg-background">
+        <div className="md:hidden border-t border-primary-foreground/15 bg-primary">
           <nav className="px-5 py-4 flex flex-col gap-1">
             {nav.map((n) => (
               <Link
                 key={n.to}
                 to={n.to}
                 onClick={() => setOpen(false)}
-                className="px-3 py-3 rounded-md text-sm font-medium hover:bg-secondary"
-                activeProps={{ className: "px-3 py-3 rounded-md text-sm font-semibold bg-secondary" }}
+                className="px-3 py-3 rounded-md text-sm font-medium hover:bg-primary-foreground/10"
+                activeProps={{ className: "px-3 py-3 rounded-md text-sm font-semibold bg-primary-foreground/15" }}
                 activeOptions={{ exact: n.to === "/" }}
               >
                 {n.label}
@@ -76,7 +76,7 @@ export function Header() {
               href="https://www.trafikskolaonline.se/skola/hogdalens"
               target="_blank"
               rel="noreferrer"
-              className="mt-2 inline-flex items-center justify-center rounded-full bg-primary text-primary-foreground px-5 py-3 text-sm font-semibold"
+              className="mt-2 inline-flex items-center justify-center rounded-full bg-primary-foreground text-primary px-5 py-3 text-sm font-semibold"
             >
               Boka tid
             </a>
