@@ -48,13 +48,13 @@ const single = [
 function Page() {
   return (
     <Layout>
-      <section className="bg-gradient-hero text-primary-foreground">
+      <section className="bg-gradient-hero border-b border-border">
         <div className="mx-auto max-w-7xl px-5 lg:px-8 py-20 lg:py-28">
-          <p className="text-sm font-semibold uppercase tracking-wider text-accent">Priser</p>
+          <p className="text-sm font-semibold uppercase tracking-wider text-primary">Priser</p>
           <h1 className="mt-3 text-5xl sm:text-6xl font-bold text-balance max-w-3xl">
             Tydliga priser. Inga överraskningar.
           </h1>
-          <p className="mt-6 text-lg text-primary-foreground/80 max-w-2xl">
+          <p className="mt-6 text-lg text-muted-foreground max-w-2xl">
             Välj ett färdigt paket eller bygg ihop din egen utbildning. Betala enkelt online med Klarna, kort eller Apple Pay.
           </p>
         </div>

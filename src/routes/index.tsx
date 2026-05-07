@@ -20,19 +20,19 @@ function Index() {
       {/* HERO */}
       <section className="relative overflow-hidden">
         <div className="absolute inset-0 -z-10 bg-gradient-hero" />
-        <div className="absolute inset-0 -z-10 opacity-30 [background-image:radial-gradient(circle_at_20%_30%,oklch(0.78_0.16_70/0.3),transparent_50%),radial-gradient(circle_at_80%_70%,oklch(0.5_0.12_240/0.4),transparent_50%)]" />
+        <div className="absolute inset-0 -z-10 opacity-60 [background-image:radial-gradient(circle_at_15%_20%,oklch(0.95_0.05_70/0.6),transparent_55%),radial-gradient(circle_at_85%_75%,oklch(0.9_0.06_165/0.35),transparent_55%)]" />
 
         <div className="mx-auto max-w-7xl px-5 lg:px-8 pt-16 pb-24 lg:pt-24 lg:pb-32 grid lg:grid-cols-12 gap-10 items-center">
-          <div className="lg:col-span-6 text-primary-foreground">
-            <div className="inline-flex items-center gap-2 rounded-full bg-primary-foreground/10 backdrop-blur px-4 py-1.5 text-xs font-medium border border-primary-foreground/20">
-              <Sparkles className="h-3.5 w-3.5 text-accent" />
+          <div className="lg:col-span-6 text-foreground">
+            <div className="inline-flex items-center gap-2 rounded-full bg-card/70 backdrop-blur px-4 py-1.5 text-xs font-medium border border-border">
+              <Sparkles className="h-3.5 w-3.5 text-primary" />
               Auktoriserad trafikskola sedan länge i Högdalen
             </div>
             <h1 className="mt-6 text-5xl sm:text-6xl lg:text-7xl font-bold leading-[1.02] text-balance">
               Om ett år kommer du
               <span className="block bg-gradient-warm bg-clip-text text-transparent">önska att du började idag.</span>
             </h1>
-            <p className="mt-6 text-lg text-primary-foreground/80 max-w-xl">
+            <p className="mt-6 text-lg text-muted-foreground max-w-xl">
               Hos Högdalens Trafikskola tar du körkortet snabbt, tryggt och kostnadseffektivt —
               med erfarna instruktörer och moderna Volkswagen-bilar.
             </p>
@@ -41,13 +41,13 @@ function Index() {
                 href="https://www.trafikskolaonline.se/skola/hogdalens"
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-full bg-accent text-accent-foreground px-7 py-3.5 text-sm font-semibold shadow-elegant hover:scale-[1.02] transition"
+                className="inline-flex items-center gap-2 rounded-full bg-primary text-primary-foreground px-7 py-3.5 text-sm font-semibold shadow-elegant hover:scale-[1.02] transition"
               >
                 Anmäl dig nu <ArrowRight className="h-4 w-4" />
               </a>
               <Link
                 to="/priser"
-                className="inline-flex items-center gap-2 rounded-full bg-primary-foreground/10 backdrop-blur border border-primary-foreground/20 text-primary-foreground px-7 py-3.5 text-sm font-semibold hover:bg-primary-foreground/20"
+                className="inline-flex items-center gap-2 rounded-full bg-card border border-border text-foreground px-7 py-3.5 text-sm font-semibold hover:bg-secondary"
               >
                 Se priser
               </Link>
@@ -59,16 +59,16 @@ function Index() {
                 ["12", "Erfarna lärare"],
                 ["4.8★", "Elevbetyg"],
               ].map(([k, v]) => (
-                <div key={v} className="border-l border-primary-foreground/20 pl-4">
+                <div key={v} className="border-l border-border pl-4">
                   <dt className="text-2xl font-display font-bold">{k}</dt>
-                  <dd className="text-xs text-primary-foreground/70 mt-1">{v}</dd>
+                  <dd className="text-xs text-muted-foreground mt-1">{v}</dd>
                 </div>
               ))}
             </dl>
           </div>
 
           <div className="lg:col-span-6 relative">
-            <div className="relative rounded-3xl overflow-hidden shadow-elegant ring-1 ring-primary-foreground/10">
+            <div className="relative rounded-3xl overflow-hidden shadow-elegant ring-1 ring-border">
               <img
                 src={heroCar}
                 alt="Volkswagen körskolebil i Stockholm"
@@ -77,8 +77,8 @@ function Index() {
                 className="w-full h-[420px] lg:h-[520px] object-cover"
               />
               <div className="absolute bottom-5 left-5 right-5 rounded-2xl bg-background/95 backdrop-blur p-4 flex items-center gap-3 shadow-soft">
-                <div className="h-10 w-10 rounded-full bg-accent/20 flex items-center justify-center">
-                  <Car className="h-5 w-5 text-accent-foreground" />
+                <div className="h-10 w-10 rounded-full bg-primary/15 flex items-center justify-center">
+                  <Car className="h-5 w-5 text-primary" />
                 </div>
                 <div>
                   <p className="text-sm font-semibold">Moderna VW Golf</p>
@@ -91,13 +91,13 @@ function Index() {
       </section>
 
       {/* CAMPAIGN BANNER */}
-      <section className="border-y border-border bg-accent/10">
+      <section className="bg-brand-green text-brand-green-foreground">
         <div className="mx-auto max-w-7xl px-5 lg:px-8 py-5 flex flex-wrap items-center justify-between gap-4">
           <p className="text-sm sm:text-base font-medium">
             🛵 <span className="font-semibold">Mopedutbildning 2026</span> — kampanjpris från
-            <span className="font-bold"> 7 500 kr</span> <span className="text-muted-foreground line-through ml-1">9 900 kr</span>
+            <span className="font-bold"> 7 500 kr</span> <span className="opacity-70 line-through ml-1">9 900 kr</span>
           </p>
-          <Link to="/utbildningar" className="text-sm font-semibold inline-flex items-center gap-1 hover:text-accent-foreground">
+          <Link to="/utbildningar" className="text-sm font-semibold inline-flex items-center gap-1 hover:opacity-80">
             Boka mopedkurs <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
@@ -157,7 +157,7 @@ function Index() {
               ["04", "Uppkörning & klart", "Risk 2 + teori- och körprov. Grattis till körkortet!"],
             ].map(([num, title, text]) => (
               <li key={num} className="relative rounded-2xl bg-card border border-border p-6">
-                <span className="font-display text-4xl font-bold text-accent">{num}</span>
+                <span className="font-display text-4xl font-bold text-primary">{num}</span>
                 <h3 className="mt-3 font-semibold">{title}</h3>
                 <p className="mt-1.5 text-sm text-muted-foreground">{text}</p>
               </li>
@@ -195,7 +195,7 @@ function Index() {
                 { name: "Magnus F.", text: "Kände mig trygg från första lektionen. Toppenbilar också." },
               ].map((t) => (
                 <figure key={t.name} className="rounded-2xl border border-border bg-card p-5">
-                  <div className="flex gap-0.5 text-accent">
+                  <div className="flex gap-0.5 text-primary">
                     {Array.from({ length: 5 }).map((_, i) => (
                       <Star key={i} className="h-4 w-4 fill-current" />
                     ))}
@@ -211,11 +211,12 @@ function Index() {
 
       {/* CTA */}
       <section className="mx-auto max-w-7xl px-5 lg:px-8 pb-24">
-        <div className="relative overflow-hidden rounded-3xl bg-gradient-hero p-10 lg:p-16 text-primary-foreground shadow-elegant">
-          <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-accent/30 blur-3xl" />
+        <div className="relative overflow-hidden rounded-3xl bg-gradient-hero border border-border p-10 lg:p-16 text-foreground shadow-elegant">
+          <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-primary/15 blur-3xl" />
+          <div className="absolute -left-16 -bottom-16 h-64 w-64 rounded-full bg-brand-green/15 blur-3xl" />
           <div className="relative max-w-2xl">
             <h2 className="text-4xl sm:text-5xl font-bold text-balance">Redo att ta första steget?</h2>
-            <p className="mt-4 text-primary-foreground/80 text-lg">
+            <p className="mt-4 text-muted-foreground text-lg">
               Du är värd att unna dig friheten att köra vart du vill. Vi är här för att hjälpa dig hela vägen.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
@@ -223,13 +224,13 @@ function Index() {
                 href="https://www.trafikskolaonline.se/skola/hogdalens"
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-full bg-accent text-accent-foreground px-7 py-3.5 text-sm font-semibold hover:scale-[1.02] transition"
+                className="inline-flex items-center gap-2 rounded-full bg-primary text-primary-foreground px-7 py-3.5 text-sm font-semibold hover:scale-[1.02] transition shadow-soft"
               >
                 Boka online <ArrowRight className="h-4 w-4" />
               </a>
               <Link
                 to="/kontakt"
-                className="inline-flex items-center gap-2 rounded-full border border-primary-foreground/30 bg-primary-foreground/10 backdrop-blur px-7 py-3.5 text-sm font-semibold hover:bg-primary-foreground/20"
+                className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-7 py-3.5 text-sm font-semibold hover:bg-secondary"
               >
                 Kontakta oss
               </Link>
