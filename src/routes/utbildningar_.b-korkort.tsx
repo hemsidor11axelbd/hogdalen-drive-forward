@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Car } from "lucide-react";
 import { UtbildningPage } from "@/components/site/UtbildningPage";
 
-export const Route = createFileRoute("/utbildningar/b-korkort")({
+export const Route = createFileRoute("/utbildningar_/b-korkort")({
   head: () => ({
     meta: [
       { title: "B-körkort — Högdalens Trafikskola" },
