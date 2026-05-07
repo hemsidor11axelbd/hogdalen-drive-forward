@@ -18,13 +18,13 @@ const team = ["Anna", "Victoria", "Pierre", "André", "Balder", "Magnus", "Lana"
 function Page() {
   return (
     <Layout>
-      <section className="bg-gradient-hero text-primary-foreground">
+      <section className="bg-gradient-hero border-b border-border">
         <div className="mx-auto max-w-7xl px-5 lg:px-8 py-20 lg:py-28">
-          <p className="text-sm font-semibold uppercase tracking-wider text-accent">Om oss</p>
+          <p className="text-sm font-semibold uppercase tracking-wider text-primary">Om oss</p>
           <h1 className="mt-3 text-5xl sm:text-6xl font-bold text-balance max-w-3xl">
             Engagerade trafiklärare med ett enda mål — din körglädje.
           </h1>
-          <p className="mt-6 text-lg text-primary-foreground/80 max-w-2xl">
+          <p className="mt-6 text-lg text-muted-foreground max-w-2xl">
             Körkortsbolaget Stockholm Högdalens Trafikskola AB drivs av människor som
             brinner för trafiksäkerhet och bra pedagogik.
           </p>
