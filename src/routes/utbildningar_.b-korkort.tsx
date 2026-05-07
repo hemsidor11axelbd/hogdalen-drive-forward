@@ -20,26 +20,31 @@ export const Route = createFileRoute("/utbildningar_/b-korkort")({
         icon: Car,
         heroImage: heroImg,
         intro:
-          "Ta körkortet i din egen takt med erfarna trafiklärare. Vi erbjuder körlektioner på både automat och manuell i moderna VW-bilar.",
+          "Lektionerna anpassas efter dina tidigare kunskaper och planeras i samråd med dig — allt för att du ska känna dig så trygg som möjligt bakom ratten.",
         highlights: [
           "Personlig utbildningsplan",
           "Moderna VW-bilar (automat & manuell)",
           "Erfarna och pedagogiska lärare",
           "Hjälp med teoriplanering",
           "Provkörning inför uppkörningen",
+          "Körlektioner giltiga i 1 år",
         ],
         details: [
           {
             heading: "Så går det till",
-            body: "Du börjar med en introduktionslektion där vi tillsammans bedömer dina förkunskaper och lägger upp en plan. Därefter bokar du lektioner när det passar dig — kvällar och helger ingår.",
+            body: "Har du aldrig kört förut börjar vi med att du får lära känna bilen och manövrera den. När du behärskar grunderna fortsätter vi i varierad trafik under skiftande förhållanden. Du kommer öva en mängd olika moment — från att starta, stanna och växla, till att planera och genomföra en vänstersväng på landsväg i rusningstrafik.",
           },
           {
-            heading: "Teori",
-            body: "Du får tillgång till digital teoriplattform med övningsfrågor och kapitel som följer Trafikverkets prov. Vi erbjuder också teorigenomgångar på trafikskolan.",
+            heading: "Automat eller manuell",
+            body: "Väljer du automat slipper du mycket av manövreringen. Bilen startar med ett mjukt gaspådrag och växlar själv när det är dags — istället för att tänka på växeln kan du koncentrera dig mer på trafiken. Det blir därför ofta lättare att lära sig att köra.",
           },
           {
             heading: "Inför uppkörning",
-            body: "När du är redo gör vi en provkörning som speglar uppkörningen så att du vet exakt vad som väntar. Vi följer dig hela vägen till godkänt prov.",
+            body: "Trafikverket ställer höga krav. För att vi ska boka prov via trafikskolan vill vi att läraren godkänt dig på samtliga moment, att du klarat våra teoriprov och genomfört en utbildningskontroll med utbildningsledaren eller annan lärare hos oss. Kostnad för lån av bil vid provet tillkommer. Du kan också boka prov privat när som helst på Trafikverket.",
+          },
+          {
+            heading: "Bokning & avbokning",
+            body: "Bokning sker via hemsidan och förskottsbetalning gäller. Avbokning av körlektion ska ske senast vardagen innan kl. 12:00, annars debiteras full avgift. Endast sjukintyg gäller vid sen avbokning.",
           },
         ],
       }}

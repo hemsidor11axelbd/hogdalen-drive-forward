@@ -21,22 +21,26 @@ export const Route = createFileRoute("/utbildningar_/risk-1")({
         heroImage: heroImg,
         price: "från 595 kr",
         intro:
-          "Riskutbildning 1 är obligatorisk för dig som ska ta B-körkort. Utbildningen handlar om alkohol, droger, trötthet och andra riskfaktorer i trafiken.",
+          "Riskettan är en obligatorisk utbildning för dig som ska ta B-körkort. Den handlar om alkohol, droger och andra risker i trafiken. Kursen hålls i våra lokaler och brukar ta ca 220 minuter inklusive rast med fika.",
         highlights: [
           "Obligatorisk för B-körkort",
-          "3 timmar inkl. paus",
-          "Ges på svenska och engelska",
-          "Hålls hos oss på trafikskolan",
-          "Rapporteras direkt till Transportstyrelsen",
+          "Cirka 220 min inkl. rast med fika",
+          "Hålls i skolans lokaler i Högdalen",
+          "Rapporteras elektroniskt till Transportstyrelsen",
+          "Avbokning senast 7 dagar innan kurstillfället",
         ],
         details: [
           {
             heading: "Innehåll",
-            body: "Vi diskuterar hur trötthet, alkohol och droger påverkar körförmågan och hur du som förare kan ta ansvar i trafiken.",
+            body: "Vi går igenom hur alkohol, droger, trötthet och andra riskfaktorer påverkar körförmågan, och hur du som förare kan ta ansvar i trafiken. Diskussion och reflektion är en viktig del av kursen.",
           },
           {
-            heading: "Boka tid",
-            body: "Vi har lediga tider varje vecka. Boka enkelt online eller ring oss så hittar vi en tid som passar.",
+            heading: "Praktiskt",
+            body: "Kursen rapporteras elektroniskt till Transportstyrelsen direkt efter genomförd utbildning. För att inte förlora din bokade plats behöver du legitimera dig vid kurstillfället med giltigt ID-kort eller pass och vara i god tid framme.",
+          },
+          {
+            heading: "Avbokning",
+            body: "Avbokning av riskettan ska ske senast 7 dagar innan kurstillfället, annars debiteras full avgift. Endast sjukintyg gäller vid sen avbokning.",
           },
         ],
       }}
