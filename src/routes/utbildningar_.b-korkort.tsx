@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Car } from "lucide-react";
 import { UtbildningPage } from "@/components/site/UtbildningPage";
+import heroImg from "@/assets/edu-bkorkort.jpg";
 
 export const Route = createFileRoute("/utbildningar_/b-korkort")({
   head: () => ({
@@ -17,6 +18,7 @@ export const Route = createFileRoute("/utbildningar_/b-korkort")({
         eyebrow: "Körkort B",
         title: "B-körkort — bil",
         icon: Car,
+        heroImage: heroImg,
         intro:
           "Ta körkortet i din egen takt med erfarna trafiklärare. Vi erbjuder körlektioner på både automat och manuell i moderna VW-bilar.",
         highlights: [

@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ShieldAlert } from "lucide-react";
 import { UtbildningPage } from "@/components/site/UtbildningPage";
+import heroImg from "@/assets/edu-risk1.jpg";
 
 export const Route = createFileRoute("/utbildningar_/risk-1")({
   head: () => ({
@@ -17,6 +18,7 @@ export const Route = createFileRoute("/utbildningar_/risk-1")({
         eyebrow: "Risk 1",
         title: "Riskutbildning 1 (Risk 1)",
         icon: ShieldAlert,
+        heroImage: heroImg,
         price: "från 595 kr",
         intro:
           "Riskutbildning 1 är obligatorisk för dig som ska ta B-körkort. Utbildningen handlar om alkohol, droger, trötthet och andra riskfaktorer i trafiken.",
