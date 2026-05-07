@@ -195,7 +195,7 @@ function Index() {
                 { name: "Magnus F.", text: "Kände mig trygg från första lektionen. Toppenbilar också." },
               ].map((t) => (
                 <figure key={t.name} className="rounded-2xl border border-border bg-card p-5">
-                  <div className="flex gap-0.5 text-accent">
+                  <div className="flex gap-0.5 text-primary">
                     {Array.from({ length: 5 }).map((_, i) => (
                       <Star key={i} className="h-4 w-4 fill-current" />
                     ))}
