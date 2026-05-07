@@ -17,9 +17,9 @@ export const Route = createFileRoute("/kontakt")({
 function Page() {
   return (
     <Layout>
-      <section className="bg-gradient-hero text-primary-foreground">
+      <section className="bg-gradient-hero border-b border-border">
         <div className="mx-auto max-w-7xl px-5 lg:px-8 py-20 lg:py-28">
-          <p className="text-sm font-semibold uppercase tracking-wider text-accent">Kontakt</p>
+          <p className="text-sm font-semibold uppercase tracking-wider text-primary">Kontakt</p>
           <h1 className="mt-3 text-5xl sm:text-6xl font-bold text-balance max-w-3xl">
             Säg hej. Vi svarar gärna.
           </h1>
