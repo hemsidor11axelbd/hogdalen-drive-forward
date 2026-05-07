@@ -12,8 +12,14 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as UtbildningarRouteImport } from './routes/utbildningar'
 import { Route as PriserRouteImport } from './routes/priser'
 import { Route as OmOssRouteImport } from './routes/om-oss'
+import { Route as MopedRouteImport } from './routes/moped'
 import { Route as KontaktRouteImport } from './routes/kontakt'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as UtbildningarRisk2RouteImport } from './routes/utbildningar_.risk-2'
+import { Route as UtbildningarRisk1RouteImport } from './routes/utbildningar_.risk-1'
+import { Route as UtbildningarIntensivRouteImport } from './routes/utbildningar_.intensiv'
+import { Route as UtbildningarHandledareRouteImport } from './routes/utbildningar_.handledare'
+import { Route as UtbildningarBKorkortRouteImport } from './routes/utbildningar_.b-korkort'
 
 const UtbildningarRoute = UtbildningarRouteImport.update({
   id: '/utbildningar',
@@ -30,6 +36,11 @@ const OmOssRoute = OmOssRouteImport.update({
   path: '/om-oss',
   getParentRoute: () => rootRouteImport,
 } as any)
+const MopedRoute = MopedRouteImport.update({
+  id: '/moped',
+  path: '/moped',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const KontaktRoute = KontaktRouteImport.update({
   id: '/kontakt',
   path: '/kontakt',
@@ -40,43 +51,126 @@ const IndexRoute = IndexRouteImport.update({
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const UtbildningarRisk2Route = UtbildningarRisk2RouteImport.update({
+  id: '/utbildningar_/risk-2',
+  path: '/utbildningar/risk-2',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const UtbildningarRisk1Route = UtbildningarRisk1RouteImport.update({
+  id: '/utbildningar_/risk-1',
+  path: '/utbildningar/risk-1',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const UtbildningarIntensivRoute = UtbildningarIntensivRouteImport.update({
+  id: '/utbildningar_/intensiv',
+  path: '/utbildningar/intensiv',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const UtbildningarHandledareRoute = UtbildningarHandledareRouteImport.update({
+  id: '/utbildningar_/handledare',
+  path: '/utbildningar/handledare',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const UtbildningarBKorkortRoute = UtbildningarBKorkortRouteImport.update({
+  id: '/utbildningar_/b-korkort',
+  path: '/utbildningar/b-korkort',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/kontakt': typeof KontaktRoute
+  '/moped': typeof MopedRoute
   '/om-oss': typeof OmOssRoute
   '/priser': typeof PriserRoute
   '/utbildningar': typeof UtbildningarRoute
+  '/utbildningar/b-korkort': typeof UtbildningarBKorkortRoute
+  '/utbildningar/handledare': typeof UtbildningarHandledareRoute
+  '/utbildningar/intensiv': typeof UtbildningarIntensivRoute
+  '/utbildningar/risk-1': typeof UtbildningarRisk1Route
+  '/utbildningar/risk-2': typeof UtbildningarRisk2Route
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/kontakt': typeof KontaktRoute
+  '/moped': typeof MopedRoute
   '/om-oss': typeof OmOssRoute
   '/priser': typeof PriserRoute
   '/utbildningar': typeof UtbildningarRoute
+  '/utbildningar/b-korkort': typeof UtbildningarBKorkortRoute
+  '/utbildningar/handledare': typeof UtbildningarHandledareRoute
+  '/utbildningar/intensiv': typeof UtbildningarIntensivRoute
+  '/utbildningar/risk-1': typeof UtbildningarRisk1Route
+  '/utbildningar/risk-2': typeof UtbildningarRisk2Route
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/kontakt': typeof KontaktRoute
+  '/moped': typeof MopedRoute
   '/om-oss': typeof OmOssRoute
   '/priser': typeof PriserRoute
   '/utbildningar': typeof UtbildningarRoute
+  '/utbildningar_/b-korkort': typeof UtbildningarBKorkortRoute
+  '/utbildningar_/handledare': typeof UtbildningarHandledareRoute
+  '/utbildningar_/intensiv': typeof UtbildningarIntensivRoute
+  '/utbildningar_/risk-1': typeof UtbildningarRisk1Route
+  '/utbildningar_/risk-2': typeof UtbildningarRisk2Route
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/kontakt' | '/om-oss' | '/priser' | '/utbildningar'
+  fullPaths:
+    | '/'
+    | '/kontakt'
+    | '/moped'
+    | '/om-oss'
+    | '/priser'
+    | '/utbildningar'
+    | '/utbildningar/b-korkort'
+    | '/utbildningar/handledare'
+    | '/utbildningar/intensiv'
+    | '/utbildningar/risk-1'
+    | '/utbildningar/risk-2'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/kontakt' | '/om-oss' | '/priser' | '/utbildningar'
-  id: '__root__' | '/' | '/kontakt' | '/om-oss' | '/priser' | '/utbildningar'
+  to:
+    | '/'
+    | '/kontakt'
+    | '/moped'
+    | '/om-oss'
+    | '/priser'
+    | '/utbildningar'
+    | '/utbildningar/b-korkort'
+    | '/utbildningar/handledare'
+    | '/utbildningar/intensiv'
+    | '/utbildningar/risk-1'
+    | '/utbildningar/risk-2'
+  id:
+    | '__root__'
+    | '/'
+    | '/kontakt'
+    | '/moped'
+    | '/om-oss'
+    | '/priser'
+    | '/utbildningar'
+    | '/utbildningar_/b-korkort'
+    | '/utbildningar_/handledare'
+    | '/utbildningar_/intensiv'
+    | '/utbildningar_/risk-1'
+    | '/utbildningar_/risk-2'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   KontaktRoute: typeof KontaktRoute
+  MopedRoute: typeof MopedRoute
   OmOssRoute: typeof OmOssRoute
   PriserRoute: typeof PriserRoute
   UtbildningarRoute: typeof UtbildningarRoute
+  UtbildningarBKorkortRoute: typeof UtbildningarBKorkortRoute
+  UtbildningarHandledareRoute: typeof UtbildningarHandledareRoute
+  UtbildningarIntensivRoute: typeof UtbildningarIntensivRoute
+  UtbildningarRisk1Route: typeof UtbildningarRisk1Route
+  UtbildningarRisk2Route: typeof UtbildningarRisk2Route
 }
 
 declare module '@tanstack/react-router' {
@@ -102,6 +196,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof OmOssRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/moped': {
+      id: '/moped'
+      path: '/moped'
+      fullPath: '/moped'
+      preLoaderRoute: typeof MopedRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/kontakt': {
       id: '/kontakt'
       path: '/kontakt'
@@ -116,15 +217,56 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/utbildningar_/risk-2': {
+      id: '/utbildningar_/risk-2'
+      path: '/utbildningar/risk-2'
+      fullPath: '/utbildningar/risk-2'
+      preLoaderRoute: typeof UtbildningarRisk2RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/utbildningar_/risk-1': {
+      id: '/utbildningar_/risk-1'
+      path: '/utbildningar/risk-1'
+      fullPath: '/utbildningar/risk-1'
+      preLoaderRoute: typeof UtbildningarRisk1RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/utbildningar_/intensiv': {
+      id: '/utbildningar_/intensiv'
+      path: '/utbildningar/intensiv'
+      fullPath: '/utbildningar/intensiv'
+      preLoaderRoute: typeof UtbildningarIntensivRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/utbildningar_/handledare': {
+      id: '/utbildningar_/handledare'
+      path: '/utbildningar/handledare'
+      fullPath: '/utbildningar/handledare'
+      preLoaderRoute: typeof UtbildningarHandledareRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/utbildningar_/b-korkort': {
+      id: '/utbildningar_/b-korkort'
+      path: '/utbildningar/b-korkort'
+      fullPath: '/utbildningar/b-korkort'
+      preLoaderRoute: typeof UtbildningarBKorkortRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   KontaktRoute: KontaktRoute,
+  MopedRoute: MopedRoute,
   OmOssRoute: OmOssRoute,
   PriserRoute: PriserRoute,
   UtbildningarRoute: UtbildningarRoute,
+  UtbildningarBKorkortRoute: UtbildningarBKorkortRoute,
+  UtbildningarHandledareRoute: UtbildningarHandledareRoute,
+  UtbildningarIntensivRoute: UtbildningarIntensivRoute,
+  UtbildningarRisk1Route: UtbildningarRisk1Route,
+  UtbildningarRisk2Route: UtbildningarRisk2Route,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

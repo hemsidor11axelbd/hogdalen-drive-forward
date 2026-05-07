@@ -5,10 +5,10 @@ import { Check } from "lucide-react";
 export const Route = createFileRoute("/priser")({
   head: () => ({
     meta: [
-      { title: "Priser — Högdalens Trafikskola" },
-      { name: "description", content: "Tydliga priser för körlektioner, riskutbildningar, handledarkurs och mopedutbildning." },
-      { property: "og:title", content: "Priser — Högdalens Trafikskola" },
-      { property: "og:description", content: "Schyssta priser, inga dolda kostnader." },
+      { title: "Priser B-körkort — Högdalens Trafikskola" },
+      { name: "description", content: "Tydliga priser för B-körkort: körlektioner, riskutbildningar och handledarkurs." },
+      { property: "og:title", content: "Priser B-körkort — Högdalens Trafikskola" },
+      { property: "og:description", content: "Schyssta priser för B-körkort. Inga dolda kostnader." },
     ],
   }),
   component: Page,
@@ -42,7 +42,6 @@ const single = [
   ["Riskutbildning 1 (svenska)", "595 kr"],
   ["Riskutbildning 1 (engelska)", "695 kr"],
   ["Handledarutbildning", "350 kr"],
-  ["Mopedutbildning AM (kampanj)", "från 7 500 kr"],
 ];
 
 function Page() {
@@ -50,12 +49,12 @@ function Page() {
     <Layout>
       <section className="bg-gradient-hero border-b border-border">
         <div className="mx-auto max-w-7xl px-5 lg:px-8 py-20 lg:py-28">
-          <p className="text-sm font-semibold uppercase tracking-wider text-primary">Priser</p>
+          <p className="text-sm font-semibold uppercase tracking-wider text-primary">Priser — B-körkort</p>
           <h1 className="mt-3 text-5xl sm:text-6xl font-bold text-balance max-w-3xl">
             Tydliga priser. Inga överraskningar.
           </h1>
           <p className="mt-6 text-lg text-muted-foreground max-w-2xl">
-            Välj ett färdigt paket eller bygg ihop din egen utbildning. Betala enkelt online med Klarna, kort eller Apple Pay.
+            Priser nedan gäller B-körkort (bil). Söker du <a href="/moped" className="underline text-primary">mopedutbildning</a>? Vi har en separat kampanjsida för det.
           </p>
         </div>
       </section>

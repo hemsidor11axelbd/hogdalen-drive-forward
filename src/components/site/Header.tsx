@@ -5,6 +5,7 @@ import { Menu, X, Phone } from "lucide-react";
 const nav = [
   { to: "/", label: "Hem" },
   { to: "/utbildningar", label: "Utbildningar" },
+  { to: "/moped", label: "Moped" },
   { to: "/priser", label: "Priser" },
   { to: "/om-oss", label: "Om oss" },
   { to: "/kontakt", label: "Kontakt" },
