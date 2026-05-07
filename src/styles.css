@@ -49,11 +49,11 @@
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.2 0.02 50);
 
-  /* Brand orange — Högdalens signature */
-  --primary: oklch(0.68 0.2 45);
+  /* Brand burnt orange — Högdalens signature */
+  --primary: oklch(0.6 0.21 38);
   --primary-foreground: oklch(0.99 0.005 80);
 
-  /* Bright amber/orange accent for highlights */
+  /* Bright amber accent for highlights */
   --accent: oklch(0.78 0.18 65);
   --accent-foreground: oklch(0.22 0.04 50);
 
