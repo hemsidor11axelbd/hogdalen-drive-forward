@@ -19,20 +19,25 @@ function Index() {
     <Layout>
       {/* HERO */}
       <section className="relative overflow-hidden">
-        <div className="absolute inset-0 -z-10 bg-gradient-hero" />
-        <div className="absolute inset-0 -z-10 opacity-60 [background-image:radial-gradient(circle_at_15%_20%,oklch(0.95_0.05_70/0.6),transparent_55%),radial-gradient(circle_at_85%_75%,oklch(0.9_0.06_165/0.35),transparent_55%)]" />
+        <img
+          src={heroCar}
+          alt=""
+          aria-hidden
+          className="absolute inset-0 -z-20 h-full w-full object-cover"
+        />
+        <div className="absolute inset-0 -z-10 bg-[linear-gradient(110deg,oklch(0.18_0.03_45/0.92)_0%,oklch(0.22_0.05_45/0.78)_45%,oklch(0.25_0.08_45/0.35)_100%)]" />
 
-        <div className="mx-auto max-w-7xl px-5 lg:px-8 pt-16 pb-24 lg:pt-24 lg:pb-32 grid lg:grid-cols-12 gap-10 items-center">
-          <div className="lg:col-span-6 text-foreground">
-            <div className="inline-flex items-center gap-2 rounded-full bg-card/70 backdrop-blur px-4 py-1.5 text-xs font-medium border border-border">
-              <Sparkles className="h-3.5 w-3.5 text-primary" />
-              Auktoriserad trafikskola sedan länge i Högdalen
+        <div className="mx-auto max-w-7xl px-5 lg:px-8 pt-20 pb-28 lg:pt-28 lg:pb-36 grid lg:grid-cols-12 gap-10 items-center">
+          <div className="lg:col-span-7 text-white">
+            <div className="inline-flex items-center gap-2 rounded-full bg-white/10 backdrop-blur px-4 py-1.5 text-xs font-medium border border-white/20 text-white">
+              <Sparkles className="h-3.5 w-3.5 text-accent" />
+              Auktoriserad trafikskola i Högdalen sedan länge
             </div>
-            <h1 className="mt-6 text-5xl sm:text-6xl lg:text-7xl font-bold leading-[1.02] text-balance">
+            <h1 className="mt-6 text-5xl sm:text-6xl lg:text-7xl font-bold leading-[1.02] text-balance text-white drop-shadow-[0_2px_30px_rgba(0,0,0,0.35)]">
               Om ett år kommer du
               <span className="block bg-gradient-warm bg-clip-text text-transparent">önska att du började idag.</span>
             </h1>
-            <p className="mt-6 text-lg text-muted-foreground max-w-xl">
+            <p className="mt-6 text-lg text-white/85 max-w-xl">
               Hos Högdalens Trafikskola tar du körkortet snabbt, tryggt och kostnadseffektivt —
               med erfarna instruktörer och moderna Volkswagen-bilar.
             </p>
@@ -47,7 +52,7 @@ function Index() {
               </a>
               <Link
                 to="/priser"
-                className="inline-flex items-center gap-2 rounded-full bg-card border border-border text-foreground px-7 py-3.5 text-sm font-semibold hover:bg-secondary"
+                className="inline-flex items-center gap-2 rounded-full bg-white/10 backdrop-blur border border-white/30 text-white px-7 py-3.5 text-sm font-semibold hover:bg-white/20"
               >
                 Se priser
               </Link>
@@ -59,31 +64,22 @@ function Index() {
                 ["12", "Erfarna lärare"],
                 ["4.8★", "Elevbetyg"],
               ].map(([k, v]) => (
-                <div key={v} className="border-l border-border pl-4">
-                  <dt className="text-2xl font-display font-bold">{k}</dt>
-                  <dd className="text-xs text-muted-foreground mt-1">{v}</dd>
+                <div key={v} className="border-l border-white/25 pl-4">
+                  <dt className="text-2xl font-display font-bold text-white">{k}</dt>
+                  <dd className="text-xs text-white/70 mt-1">{v}</dd>
                 </div>
               ))}
             </dl>
           </div>
 
-          <div className="lg:col-span-6 relative">
-            <div className="relative rounded-3xl overflow-hidden shadow-elegant ring-1 ring-border">
-              <img
-                src={heroCar}
-                alt="Volkswagen körskolebil i Stockholm"
-                width={1536}
-                height={1024}
-                className="w-full h-[420px] lg:h-[520px] object-cover"
-              />
-              <div className="absolute bottom-5 left-5 right-5 rounded-2xl bg-background/95 backdrop-blur p-4 flex items-center gap-3 shadow-soft">
-                <div className="h-10 w-10 rounded-full bg-primary/15 flex items-center justify-center">
-                  <Car className="h-5 w-5 text-primary" />
-                </div>
-                <div>
-                  <p className="text-sm font-semibold">Moderna VW Golf</p>
-                  <p className="text-xs text-muted-foreground">Automat & manuell — säkra och lättkörda</p>
-                </div>
+          <div className="lg:col-span-5 relative hidden lg:block">
+            <div className="rounded-2xl bg-background/95 backdrop-blur p-5 flex items-center gap-3 shadow-elegant ring-1 ring-white/10 max-w-sm ml-auto">
+              <div className="h-11 w-11 rounded-full bg-primary/15 flex items-center justify-center flex-shrink-0">
+                <Car className="h-5 w-5 text-primary" />
+              </div>
+              <div>
+                <p className="text-sm font-semibold">Moderna VW Golf</p>
+                <p className="text-xs text-muted-foreground">Automat & manuell — säkra och lättkörda</p>
               </div>
             </div>
           </div>
