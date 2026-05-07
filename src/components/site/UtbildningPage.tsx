@@ -11,15 +11,22 @@ export type UtbildningContent = {
   details: { heading: string; body: string }[];
   price?: string;
   ctaLabel?: string;
+  heroImage?: string;
 };
 
 export function UtbildningPage({ content }: { content: UtbildningContent }) {
   const Icon = content.icon;
   return (
     <Layout>
-      <section className="bg-gradient-hero border-b border-border">
-        <div className="mx-auto max-w-7xl px-5 lg:px-8 py-16 lg:py-24">
-          <Link to="/utbildningar" className="text-sm text-primary font-medium hover:underline">
+      <section className="relative overflow-hidden border-b border-border">
+        {content.heroImage && (
+          <>
+            <img src={content.heroImage} alt="" aria-hidden className="absolute inset-0 -z-20 h-full w-full object-cover" />
+            <div className="absolute inset-0 -z-10 bg-[linear-gradient(110deg,oklch(0.2_0.03_45/0.85)_0%,oklch(0.25_0.05_45/0.65)_60%,oklch(0.3_0.06_45/0.3)_100%)]" />
+          </>
+        )}
+        <div className={`mx-auto max-w-7xl px-5 lg:px-8 py-16 lg:py-24 ${content.heroImage ? "text-white" : ""}`}>
+          <Link to="/utbildningar" className={`text-sm font-medium hover:underline ${content.heroImage ? "text-white/90" : "text-primary"}`}>
             ← Alla utbildningar
           </Link>
           <div className="mt-6 flex items-start gap-5">
@@ -27,11 +34,11 @@ export function UtbildningPage({ content }: { content: UtbildningContent }) {
               <Icon className="h-6 w-6" />
             </div>
             <div>
-              <p className="text-sm font-semibold uppercase tracking-wider text-primary">{content.eyebrow}</p>
+              <p className={`text-sm font-semibold uppercase tracking-wider ${content.heroImage ? "text-white/90" : "text-primary"}`}>{content.eyebrow}</p>
               <h1 className="mt-2 text-4xl sm:text-5xl font-bold text-balance max-w-3xl">{content.title}</h1>
             </div>
           </div>
-          <p className="mt-6 text-lg text-muted-foreground max-w-2xl">{content.intro}</p>
+          <p className={`mt-6 text-lg max-w-2xl ${content.heroImage ? "text-white/85" : "text-muted-foreground"}`}>{content.intro}</p>
           {content.price && (
             <p className="mt-4 text-2xl font-display font-bold">{content.price}</p>
           )}

@@ -25,7 +25,7 @@ function Index() {
           aria-hidden
           className="absolute inset-0 -z-20 h-full w-full object-cover"
         />
-        <div className="absolute inset-0 -z-10 bg-[linear-gradient(110deg,oklch(0.18_0.03_45/0.92)_0%,oklch(0.22_0.05_45/0.78)_45%,oklch(0.25_0.08_45/0.35)_100%)]" />
+        <div className="absolute inset-0 -z-10 bg-[linear-gradient(110deg,oklch(0.22_0.04_45/0.78)_0%,oklch(0.28_0.06_45/0.55)_45%,oklch(0.35_0.05_45/0.15)_100%)]" />
 
         <div className="mx-auto max-w-7xl px-5 lg:px-8 pt-20 pb-28 lg:pt-28 lg:pb-36 grid lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 text-white">
