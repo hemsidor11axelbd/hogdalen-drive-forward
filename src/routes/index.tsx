@@ -157,7 +157,7 @@ function Index() {
               ["04", "Uppkörning & klart", "Risk 2 + teori- och körprov. Grattis till körkortet!"],
             ].map(([num, title, text]) => (
               <li key={num} className="relative rounded-2xl bg-card border border-border p-6">
-                <span className="font-display text-4xl font-bold text-accent">{num}</span>
+                <span className="font-display text-4xl font-bold text-primary">{num}</span>
                 <h3 className="mt-3 font-semibold">{title}</h3>
                 <p className="mt-1.5 text-sm text-muted-foreground">{text}</p>
               </li>
