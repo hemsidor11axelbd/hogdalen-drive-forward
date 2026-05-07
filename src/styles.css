@@ -53,9 +53,9 @@
   --primary: oklch(0.68 0.2 45);
   --primary-foreground: oklch(0.99 0.005 80);
 
-  /* Deep charcoal accent */
-  --accent: oklch(0.22 0.02 50);
-  --accent-foreground: oklch(0.99 0.005 80);
+  /* Bright amber/orange accent for highlights */
+  --accent: oklch(0.78 0.18 65);
+  --accent-foreground: oklch(0.22 0.04 50);
 
   --secondary: oklch(0.96 0.018 70);
   --secondary-foreground: oklch(0.2 0.02 50);
