@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { BookOpen } from "lucide-react";
 import { UtbildningPage } from "@/components/site/UtbildningPage";
 
-export const Route = createFileRoute("/utbildningar/handledare")({
+export const Route = createFileRoute("/utbildningar_/handledare")({
   head: () => ({
     meta: [
       { title: "Handledarutbildning — Högdalens Trafikskola" },

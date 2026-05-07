@@ -15,11 +15,11 @@ import { Route as OmOssRouteImport } from './routes/om-oss'
 import { Route as MopedRouteImport } from './routes/moped'
 import { Route as KontaktRouteImport } from './routes/kontakt'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as UtbildningarRisk2RouteImport } from './routes/utbildningar.risk-2'
-import { Route as UtbildningarRisk1RouteImport } from './routes/utbildningar.risk-1'
-import { Route as UtbildningarIntensivRouteImport } from './routes/utbildningar.intensiv'
-import { Route as UtbildningarHandledareRouteImport } from './routes/utbildningar.handledare'
-import { Route as UtbildningarBKorkortRouteImport } from './routes/utbildningar.b-korkort'
+import { Route as UtbildningarRisk2RouteImport } from './routes/utbildningar_.risk-2'
+import { Route as UtbildningarRisk1RouteImport } from './routes/utbildningar_.risk-1'
+import { Route as UtbildningarIntensivRouteImport } from './routes/utbildningar_.intensiv'
+import { Route as UtbildningarHandledareRouteImport } from './routes/utbildningar_.handledare'
+import { Route as UtbildningarBKorkortRouteImport } from './routes/utbildningar_.b-korkort'
 
 const UtbildningarRoute = UtbildningarRouteImport.update({
   id: '/utbildningar',
@@ -52,29 +52,29 @@ const IndexRoute = IndexRouteImport.update({
   getParentRoute: () => rootRouteImport,
 } as any)
 const UtbildningarRisk2Route = UtbildningarRisk2RouteImport.update({
-  id: '/risk-2',
-  path: '/risk-2',
-  getParentRoute: () => UtbildningarRoute,
+  id: '/utbildningar_/risk-2',
+  path: '/utbildningar/risk-2',
+  getParentRoute: () => rootRouteImport,
 } as any)
 const UtbildningarRisk1Route = UtbildningarRisk1RouteImport.update({
-  id: '/risk-1',
-  path: '/risk-1',
-  getParentRoute: () => UtbildningarRoute,
+  id: '/utbildningar_/risk-1',
+  path: '/utbildningar/risk-1',
+  getParentRoute: () => rootRouteImport,
 } as any)
 const UtbildningarIntensivRoute = UtbildningarIntensivRouteImport.update({
-  id: '/intensiv',
-  path: '/intensiv',
-  getParentRoute: () => UtbildningarRoute,
+  id: '/utbildningar_/intensiv',
+  path: '/utbildningar/intensiv',
+  getParentRoute: () => rootRouteImport,
 } as any)
 const UtbildningarHandledareRoute = UtbildningarHandledareRouteImport.update({
-  id: '/handledare',
-  path: '/handledare',
-  getParentRoute: () => UtbildningarRoute,
+  id: '/utbildningar_/handledare',
+  path: '/utbildningar/handledare',
+  getParentRoute: () => rootRouteImport,
 } as any)
 const UtbildningarBKorkortRoute = UtbildningarBKorkortRouteImport.update({
-  id: '/b-korkort',
-  path: '/b-korkort',
-  getParentRoute: () => UtbildningarRoute,
+  id: '/utbildningar_/b-korkort',
+  path: '/utbildningar/b-korkort',
+  getParentRoute: () => rootRouteImport,
 } as any)
 
 export interface FileRoutesByFullPath {
@@ -83,7 +83,7 @@ export interface FileRoutesByFullPath {
   '/moped': typeof MopedRoute
   '/om-oss': typeof OmOssRoute
   '/priser': typeof PriserRoute
-  '/utbildningar': typeof UtbildningarRouteWithChildren
+  '/utbildningar': typeof UtbildningarRoute
   '/utbildningar/b-korkort': typeof UtbildningarBKorkortRoute
   '/utbildningar/handledare': typeof UtbildningarHandledareRoute
   '/utbildningar/intensiv': typeof UtbildningarIntensivRoute
@@ -96,7 +96,7 @@ export interface FileRoutesByTo {
   '/moped': typeof MopedRoute
   '/om-oss': typeof OmOssRoute
   '/priser': typeof PriserRoute
-  '/utbildningar': typeof UtbildningarRouteWithChildren
+  '/utbildningar': typeof UtbildningarRoute
   '/utbildningar/b-korkort': typeof UtbildningarBKorkortRoute
   '/utbildningar/handledare': typeof UtbildningarHandledareRoute
   '/utbildningar/intensiv': typeof UtbildningarIntensivRoute
@@ -110,12 +110,12 @@ export interface FileRoutesById {
   '/moped': typeof MopedRoute
   '/om-oss': typeof OmOssRoute
   '/priser': typeof PriserRoute
-  '/utbildningar': typeof UtbildningarRouteWithChildren
-  '/utbildningar/b-korkort': typeof UtbildningarBKorkortRoute
-  '/utbildningar/handledare': typeof UtbildningarHandledareRoute
-  '/utbildningar/intensiv': typeof UtbildningarIntensivRoute
-  '/utbildningar/risk-1': typeof UtbildningarRisk1Route
-  '/utbildningar/risk-2': typeof UtbildningarRisk2Route
+  '/utbildningar': typeof UtbildningarRoute
+  '/utbildningar_/b-korkort': typeof UtbildningarBKorkortRoute
+  '/utbildningar_/handledare': typeof UtbildningarHandledareRoute
+  '/utbildningar_/intensiv': typeof UtbildningarIntensivRoute
+  '/utbildningar_/risk-1': typeof UtbildningarRisk1Route
+  '/utbildningar_/risk-2': typeof UtbildningarRisk2Route
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -152,11 +152,11 @@ export interface FileRouteTypes {
     | '/om-oss'
     | '/priser'
     | '/utbildningar'
-    | '/utbildningar/b-korkort'
-    | '/utbildningar/handledare'
-    | '/utbildningar/intensiv'
-    | '/utbildningar/risk-1'
-    | '/utbildningar/risk-2'
+    | '/utbildningar_/b-korkort'
+    | '/utbildningar_/handledare'
+    | '/utbildningar_/intensiv'
+    | '/utbildningar_/risk-1'
+    | '/utbildningar_/risk-2'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -165,7 +165,12 @@ export interface RootRouteChildren {
   MopedRoute: typeof MopedRoute
   OmOssRoute: typeof OmOssRoute
   PriserRoute: typeof PriserRoute
-  UtbildningarRoute: typeof UtbildningarRouteWithChildren
+  UtbildningarRoute: typeof UtbildningarRoute
+  UtbildningarBKorkortRoute: typeof UtbildningarBKorkortRoute
+  UtbildningarHandledareRoute: typeof UtbildningarHandledareRoute
+  UtbildningarIntensivRoute: typeof UtbildningarIntensivRoute
+  UtbildningarRisk1Route: typeof UtbildningarRisk1Route
+  UtbildningarRisk2Route: typeof UtbildningarRisk2Route
 }
 
 declare module '@tanstack/react-router' {
@@ -212,63 +217,43 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/utbildningar/risk-2': {
-      id: '/utbildningar/risk-2'
-      path: '/risk-2'
+    '/utbildningar_/risk-2': {
+      id: '/utbildningar_/risk-2'
+      path: '/utbildningar/risk-2'
       fullPath: '/utbildningar/risk-2'
       preLoaderRoute: typeof UtbildningarRisk2RouteImport
-      parentRoute: typeof UtbildningarRoute
+      parentRoute: typeof rootRouteImport
     }
-    '/utbildningar/risk-1': {
-      id: '/utbildningar/risk-1'
-      path: '/risk-1'
+    '/utbildningar_/risk-1': {
+      id: '/utbildningar_/risk-1'
+      path: '/utbildningar/risk-1'
       fullPath: '/utbildningar/risk-1'
       preLoaderRoute: typeof UtbildningarRisk1RouteImport
-      parentRoute: typeof UtbildningarRoute
+      parentRoute: typeof rootRouteImport
     }
-    '/utbildningar/intensiv': {
-      id: '/utbildningar/intensiv'
-      path: '/intensiv'
+    '/utbildningar_/intensiv': {
+      id: '/utbildningar_/intensiv'
+      path: '/utbildningar/intensiv'
       fullPath: '/utbildningar/intensiv'
       preLoaderRoute: typeof UtbildningarIntensivRouteImport
-      parentRoute: typeof UtbildningarRoute
+      parentRoute: typeof rootRouteImport
     }
-    '/utbildningar/handledare': {
-      id: '/utbildningar/handledare'
-      path: '/handledare'
+    '/utbildningar_/handledare': {
+      id: '/utbildningar_/handledare'
+      path: '/utbildningar/handledare'
       fullPath: '/utbildningar/handledare'
       preLoaderRoute: typeof UtbildningarHandledareRouteImport
-      parentRoute: typeof UtbildningarRoute
+      parentRoute: typeof rootRouteImport
     }
-    '/utbildningar/b-korkort': {
-      id: '/utbildningar/b-korkort'
-      path: '/b-korkort'
+    '/utbildningar_/b-korkort': {
+      id: '/utbildningar_/b-korkort'
+      path: '/utbildningar/b-korkort'
       fullPath: '/utbildningar/b-korkort'
       preLoaderRoute: typeof UtbildningarBKorkortRouteImport
-      parentRoute: typeof UtbildningarRoute
+      parentRoute: typeof rootRouteImport
     }
   }
 }
-
-interface UtbildningarRouteChildren {
-  UtbildningarBKorkortRoute: typeof UtbildningarBKorkortRoute
-  UtbildningarHandledareRoute: typeof UtbildningarHandledareRoute
-  UtbildningarIntensivRoute: typeof UtbildningarIntensivRoute
-  UtbildningarRisk1Route: typeof UtbildningarRisk1Route
-  UtbildningarRisk2Route: typeof UtbildningarRisk2Route
-}
-
-const UtbildningarRouteChildren: UtbildningarRouteChildren = {
-  UtbildningarBKorkortRoute: UtbildningarBKorkortRoute,
-  UtbildningarHandledareRoute: UtbildningarHandledareRoute,
-  UtbildningarIntensivRoute: UtbildningarIntensivRoute,
-  UtbildningarRisk1Route: UtbildningarRisk1Route,
-  UtbildningarRisk2Route: UtbildningarRisk2Route,
-}
-
-const UtbildningarRouteWithChildren = UtbildningarRoute._addFileChildren(
-  UtbildningarRouteChildren,
-)
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
@@ -276,8 +261,23 @@ const rootRouteChildren: RootRouteChildren = {
   MopedRoute: MopedRoute,
   OmOssRoute: OmOssRoute,
   PriserRoute: PriserRoute,
-  UtbildningarRoute: UtbildningarRouteWithChildren,
+  UtbildningarRoute: UtbildningarRoute,
+  UtbildningarBKorkortRoute: UtbildningarBKorkortRoute,
+  UtbildningarHandledareRoute: UtbildningarHandledareRoute,
+  UtbildningarIntensivRoute: UtbildningarIntensivRoute,
+  UtbildningarRisk1Route: UtbildningarRisk1Route,
+  UtbildningarRisk2Route: UtbildningarRisk2Route,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
+
+import type { getRouter } from './router.tsx'
+import type { startInstance } from './start.ts'
+declare module '@tanstack/react-start' {
+  interface Register {
+    ssr: true
+    router: Awaited<ReturnType<typeof getRouter>>
+    config: Awaited<ReturnType<typeof startInstance.getOptions>>
+  }
+}

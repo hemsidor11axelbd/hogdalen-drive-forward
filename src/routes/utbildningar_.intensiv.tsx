@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Zap } from "lucide-react";
 import { UtbildningPage } from "@/components/site/UtbildningPage";
 
-export const Route = createFileRoute("/utbildningar/intensiv")({
+export const Route = createFileRoute("/utbildningar_/intensiv")({
   head: () => ({
     meta: [
       { title: "Intensivkurs — Högdalens Trafikskola" },

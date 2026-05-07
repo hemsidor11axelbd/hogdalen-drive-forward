@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { ShieldAlert } from "lucide-react";
 import { UtbildningPage } from "@/components/site/UtbildningPage";
 
-export const Route = createFileRoute("/utbildningar/risk-2")({
+export const Route = createFileRoute("/utbildningar_/risk-2")({
   head: () => ({
     meta: [
       { title: "Riskutbildning 2 (halkan) — Högdalens Trafikskola" },
