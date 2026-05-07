@@ -91,13 +91,13 @@ function Index() {
       </section>
 
       {/* CAMPAIGN BANNER */}
-      <section className="border-y border-border bg-accent/10">
+      <section className="bg-brand-green text-brand-green-foreground">
         <div className="mx-auto max-w-7xl px-5 lg:px-8 py-5 flex flex-wrap items-center justify-between gap-4">
           <p className="text-sm sm:text-base font-medium">
             🛵 <span className="font-semibold">Mopedutbildning 2026</span> — kampanjpris från
-            <span className="font-bold"> 7 500 kr</span> <span className="text-muted-foreground line-through ml-1">9 900 kr</span>
+            <span className="font-bold"> 7 500 kr</span> <span className="opacity-70 line-through ml-1">9 900 kr</span>
           </p>
-          <Link to="/utbildningar" className="text-sm font-semibold inline-flex items-center gap-1 hover:text-accent-foreground">
+          <Link to="/utbildningar" className="text-sm font-semibold inline-flex items-center gap-1 hover:opacity-80">
             Boka mopedkurs <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
